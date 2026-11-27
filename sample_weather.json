@@ -1,0 +1,12 @@
+{
+  "data": {
+    "time": "2026-11-23T10:10:00Z",
+    "values": {
+      "temperature": 7.5,
+      "humidity": 82
+    }
+  },
+  "location": {
+    "name": "Berlin"
+  }
+}
